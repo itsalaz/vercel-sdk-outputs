@@ -1,0 +1,12 @@
+{
+    "type": "module",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "@ai-sdk/openai": "^2.0.64",
+        "ai": "^5.0.90",
+        "dotenv": "^17.2.3",
+        "zod": "^4.1.12"
+    }
+}
